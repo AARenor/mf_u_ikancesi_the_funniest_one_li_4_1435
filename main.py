@@ -7,7 +7,7 @@ TEXT = "I'm out today. My houseplant is covering my inbox; it has already replie
 
 
 def output_dir() -> Path:
-    return Path(os.getenv("MAKEFUN_OUTPUT_DIR", "/output"))
+    return Path(os.getenv("MAKEFUN_OUTPUT_DIR", os.getenv("OUTPUT_DIR", "/output")))
 
 
 def main() -> None:
